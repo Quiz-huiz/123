@@ -7,6 +7,14 @@ const QUIZZES = [
     subject: 'FIZIOLOGIE',
     accent: 'quiz-art-green',
   },
+  {
+    id: 'biostatistica-metodologia-bcm',
+    title: 'Biostatistică și metodologia cercetării',
+    file: 'assets/quiz/bcm-ro.json',
+    description: 'Un set de întrebări despre biostatistică, epidemiologie și metodologia cercetării.',
+    subject: 'BCM · BIOSTATISTICĂ',
+    accent: 'quiz-art-blue',
+  },
 ];
 
 const STORAGE_KEY = 'studiu-progress-v1';
